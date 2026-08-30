@@ -2,7 +2,7 @@ name: Doomsday Countdown Clock
 
 on:
   schedule:
-    - cron: '0 18 * * *' # Runs automatically every day at 6 PM UTC (9 PM Doha time)
+    - cron: '0 6 * * *' # Runs automatically every day at 6 AM UTC (9 AM Doha time)
   workflow_dispatch: # Allows you to click a button to run it manually
 
 jobs:
